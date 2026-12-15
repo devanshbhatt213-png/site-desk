@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site Desk — a proper website for your business, live in 7 days</title>
+<meta name="description" content="Site Desk builds a five-page website for local businesses. Fixed price $750, live in 7 days, free mockup of your home page first.">
+<style>
+  :root{--ink:#101418;--muted:#5b6672;--line:#e3e7ea;--bg:#fff;--soft:#f6f7f8;--accent:#0f6b4f;--accent-soft:#e8f3ee}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+  .logo{font-weight:700;letter-spacing:-.02em;font-size:18px}
+  .logo span{color:var(--accent)}
+  .nav a.mail{color:var(--ink);text-decoration:none;font-size:14px;border:1px solid var(--line);padding:8px 14px;border-radius:999px}
+  .nav a.mail:hover{background:var(--soft)}
+  h1{font-size:clamp(30px,5vw,46px);line-height:1.15;letter-spacing:-.03em;margin:56px 0 16px;max-width:18ch}
+  .lede{font-size:18px;color:var(--muted);max-width:52ch;margin:0 0 28px}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:8px}
+  .btn:hover{background:#0c5740}
+  .btn.ghost{background:none;color:var(--ink);border:1px solid var(--line);margin-left:8px;font-weight:500}
+  .btn.ghost:hover{background:var(--soft)}
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:48px 0 8px;border-top:1px solid var(--line);padding-top:24px}
+  .facts div strong{display:block;font-size:15px}
+  .facts div span{font-size:14px;color:var(--muted)}
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  h2{font-size:24px;letter-spacing:-.02em;margin:0 0 8px}
+  .sub{color:var(--muted);margin:0 0 32px}
+  .pages{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+  .pages div{background:var(--soft);border-radius:10px;padding:18px 16px;font-size:14px;font-weight:600}
+  .pages div small{display:block;font-weight:400;color:var(--muted);margin-top:4px}
+  .steps{counter-reset:s;list-style:none;padding:0;margin:0}
+  .steps li{counter-increment:s;position:relative;padding-left:52px;margin-bottom:24px}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+  .steps strong{display:block}
+  .steps span{color:var(--muted);font-size:15px}
+  .price{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:start}
+  .card{border:1px solid var(--line);border-radius:14px;padding:28px}
+  .card .amt{font-size:40px;font-weight:700;letter-spacing:-.03em;margin:0}
+  .card .amt small{font-size:14px;font-weight:400;color:var(--muted);letter-spacing:0}
+  .card ul{padding-left:18px;margin:18px 0 0}
+  .card li{margin-bottom:8px;font-size:15px}
+  .note{font-size:14px;color:var(--muted);margin-top:16px}
+  details{border-bottom:1px solid var(--line);padding:16px 0}
+  summary{cursor:pointer;font-weight:600}
+  details p{color:var(--muted);margin:10px 0 0;font-size:15px}
+  .cta{background:var(--ink);color:#fff;border-radius:16px;padding:44px 32px;text-align:center}
+  .cta h2{color:#fff}
+  .cta p{color:#b9c2cb;margin:0 0 24px}
+  .cta .btn{background:#fff;color:var(--ink)}
+  .cta .btn:hover{background:#e9ecef}
+  footer{padding:32px 0 56px;color:var(--muted);font-size:13px}
+  @media(max-width:720px){.pages{grid-template-columns:repeat(2,1fr)}.price{grid-template-columns:1fr}.facts{grid-template-columns:1fr;gap:12px}.btn.ghost{margin:12px 0 0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="logo">Site<span>Desk</span></div>
+    <a class="mail" href="mailto:devanshbhatt213@gmail.com?subject=Website%20for%20my%20business">Get a free mockup</a>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <h1>A proper website for your business, live in 7 days.</h1>
+    <p class="lede">I build five-page websites for local businesses. Fixed price. No agency games. You see a free mockup of your own home page before you pay anything.</p>
+    <a class="btn" href="mailto:devanshbhatt213@gmail.com?subject=Website%20for%20my%20business&body=Business%20name%3A%0AWhat%20you%20do%3A%0ACurrent%20website%20(if%20any)%3A">Ask for a free mockup</a>
+    <a class="btn ghost" href="#price">See the price</a>
+    <div class="facts">
+      <div><strong>7 days</strong><span>From deposit to live site</span></div>
+      <div><strong>$750</strong><span>Fixed. No hourly billing.</span></div>
+      <div><strong>Free mockup</strong><span>Of your own home page first</span></div>
+    </div>
+  </div>
+  <section>
+    <div class="wrap">
+      <h2>What you get</h2>
+      <p class="sub">Five pages that do the one job that matters: turn a visitor into a call or a message.</p>
+      <div class="pages">
+        <div>Home<small>What you do, who for</small></div>
+        <div>Services<small>Clear list and prices</small></div>
+        <div>About<small>Why people trust you</small></div>
+        <div>Gallery<small>Photos of your work</small></div>
+        <div>Contact<small>Phone, map, hours</small></div>
+      </div>
+      <p class="note">Every site works on a phone, loads in under two seconds, and has your phone number clickable at the top. Your text is written with you, not copied from a template.</p>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <h2>How the 7 days work</h2>
+      <p class="sub">Same steps every time. You know exactly what happens next.</p>
+      <ol class="steps">
+        <li><strong>Day 0 — Free mockup</strong><span>I send a picture of your new home page. No cost, no commitment, no meeting.</span></li>
+        <li><strong>Day 1 — Yes and deposit</strong><span>You pay 50% ($375). I send a short list of questions: services, hours, photos, phone number.</span></li>
+        <li><strong>Day 2–4 — Build</strong><span>I build all five pages and put them on a private link for you to check.</span></li>
+        <li><strong>Day 5–6 — Your edits</strong><span>Two rounds of changes. Text, photos, colours, all of it.</span></li>
+        <li><strong>Day 7 — Live</strong><span>I connect your domain, test on a phone, and hand over the login. Final 50% ($375) at this point.</span></li>
+      </ol>
+    </div>
+  </section>
+  <section id="price">
+    <div class="wrap price">
+      <div>
+        <h2>Simple pricing</h2>
+        <p class="sub">One price for the whole site. Hosting and domain are yours to keep.</p>
+        <div class="card">
+          <p class="amt">$750 <small>one time</small></p>
+          <ul>
+            <li>Five pages, written and built</li>
+            <li>Mobile and tablet ready</li>
+            <li>Domain connected for you</li>
+            <li>Two rounds of edits</li>
+            <li>Yours to keep: hosting login and all files</li>
+          </ul>
+          <p class="note">Split in two: $375 to start, $375 when it goes live.</p>
+        </div>
+      </div>
+      <div>
+        <div class="card" style="background:var(--soft);border-color:transparent">
+          <strong>Optional care plan</strong>
+          <p class="amt" style="font-size:28px;margin-top:8px">$25 <small>/ month</small></p>
+          <ul>
+            <li>Hosting and backups</li>
+            <li>Small text and photo edits</li>
+            <li>Updates kept current</li>
+            <li>Cancel any time</li>
+          </ul>
+          <p class="note">Not required. Many people host it themselves for a few dollars a month.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <h2>Questions people ask</h2>
+      <div style="margin-top:24px">
+        <details><summary>Why is it this cheap?</summary><p>I build one kind of site, so it is fast. No office, no account manager, no long contract. You pay for the work, not the overhead.</p></details>
+        <details><summary>I already have a website. Do I need a new one?</summary><p>Often not. If your site is slow or broken on a phone, the mockup will show you the difference. You decide after you see it.</p></details>
+        <details><summary>What if I do not like the mockup?</summary><p>Then you say no, and that is the end. You pay nothing and you keep the mockup picture.</p></details>
+        <details><summary>Who owns the site?</summary><p>You do. I hand over the hosting login, the domain and all the files. Nothing is locked to me.</p></details>
+        <details><summary>Do you write the text?</summary><p>Yes. I ask a few questions and write a first draft. You correct it. This is usually the part clients like most.</p></details>
+      </div>
+    </div>
+  </section>
+  <div class="wrap">
+    <div class="cta">
+      <h2>Want to see your home page first?</h2>
+      <p>Reply with your business name and what you do. I will send a mockup, free.</p>
+      <a class="btn" href="mailto:devanshbhatt213@gmail.com?subject=Website%20for%20my%20business&body=Business%20name%3A%0AWhat%20you%20do%3A%0ACurrent%20website%20(if%20any)%3A">Ask for a free mockup</a>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    Site Desk · devanshbhatt213@gmail.com · [add your postal address here]<br>
+    This site does not use cookies or trackers.
+  </div>
+</footer>
+</body>
+</html>
