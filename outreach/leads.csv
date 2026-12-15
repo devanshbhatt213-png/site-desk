@@ -1,0 +1,3 @@
+business,owner_first_name,category,town,email,phone,website,problem_noticed,status,step1_sent,step2_sent,step3_sent,mockup_sent,last_reply,notes
+Example Plumbing Co,Sam,plumber,Austin,sam@exampleplumbing.com,512-555-0100,exampleplumbing.com,Phone number not clickable on mobile,new,,,,,,Found on Google Maps
+Example Dental,Ana,dentist,Austin,ana@exampledental.com,512-555-0110,none,No website at all; only a Facebook page,new,,,,,,High value; 140 reviews
